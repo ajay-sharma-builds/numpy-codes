@@ -1,0 +1,107 @@
+Question : What is Pandas ?
+
+=> This is a powerful python library for working with structured data.
+
+It helps us clean, organize and analyse tabular data in Python.
+
+This is specially useful when our data look like an Excel Sheet, CSV file, or db table
+
+We can also create charts on data using this.
+
+-----------------------------------------------------------------------------------------------
+
+Question : What is NumPy ?
+
+=> The code of Pandas is built on NumPy. You cannot learn Pandas Without learning NumPy.
+
+NumPy helps in creating array objects. Array contains only single data type.
+
+NumPy is very fast for millions of data as compared to python "List"
+
+-----------------------------------------------------------------------------------------------
+
+Question : What is NumPy Array ?
+
+=> This is the core data structure behind "fast numerical computing" in Python.
+
+1. Single data type 
+2. Fixed shape
+3. Fast operations
+
+
+*  A NumPy array is a compact, efficient container for numerical data.
+
+*  Unlike regular python lists, NumPy arrays are designed for speed and mathematical operations.
+
+*  They usually store one data type, can be one-dimensional or multi-dimensional and are great for data analysis and scientific computing.
+
+*  The array's values can change, but its overall size is typically fixed after creation.
+
+
+
+( np is the standard alias for NumPy )
+
+Properties: 
+ -> ndim  - how many axes the array has
+ -> shape - how many elements in each axis
+ -> size  - total number of values
+ -> dtype - the type of data stored
+
+
+-----------------------------------------------------------------------------------------------
+
+
+=> CREATING ARRAYS IN NumPy (built in functions that generates arrays directly
+
+
+Besides converting python lists, NumPy provides fast built in functions to create arrays with specific shapes and values
+
+1st method: -----
+
+Syntax: np.ones((rows, cols), dtype) - create an array filled with ones
+
+2nd method: -----
+
+Syntax: np.zeros((rows, cols), dtype) - create an array filled with zeros
+
+3rd method: -----
+
+Syntax: np.arange(start, stop, step) - create evenly stepped values in a range (stop is exclusive)
+
+4th method: -----
+
+Syntax: np.linspace(start, stop, n) - creates evenly spaced values between two points (start and stop are included in the sequence)
+
+5th method: -----
+
+Syntax: array.reshape(row, cols) - changes an array into a new compatible shape
+
+
+-----------------------------------------------------------------------------------------------
+
+
+
+=> GENERATING ARRAYS WITH RANDOM NUMBERS
+
+
+Three useful NumPy tools for sampling and simulation
+
+1) --- default_rng --- 
+
+
+Creates a random number generator. Use a seed when you want reproducible results.
+
+np.random.default_rng(seed)
+sn
+
+
+
+
+
+
+
+
+
+
+
+
