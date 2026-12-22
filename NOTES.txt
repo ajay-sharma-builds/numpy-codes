@@ -1,3 +1,6 @@
+https://youtu.be/UfTPDxPzWc4?si=tARh8vmVUqNvniST
+
+
 Question : What is Pandas ?
 
 => This is a powerful python library for working with structured data.
@@ -79,8 +82,6 @@ Syntax: array.reshape(row, cols) - changes an array into a new compatible shape
 
 -----------------------------------------------------------------------------------------------
 
-
-
 => GENERATING ARRAYS WITH RANDOM NUMBERS
 
 
@@ -88,12 +89,45 @@ Three useful NumPy tools for sampling and simulation
 
 1) --- default_rng --- 
 
-
-Creates a random number generator. Use a seed when you want reproducible results.
+Creates a random number generator object.
+Use a seed when you want reproducible results.
 
 np.random.default_rng(seed)
-sn
 
+2) --- random ---
+
+Generates random values from a uniform distribution between 0 and 1
+
+rng.random(size)
+
+3) --- normal ---
+
+Generates a random values from a normal distribution using a mean and standard deviation
+
+rng.normal(loc, scale, size)
+
+
+-----------------------------------------------------------------------------------------------
+
+=> INDEXING AND SLICINGS
+
+(INDEXING IN 1D ARRAY)
+
+arr[index]
+
+arr[start:stop:step]
+
+(INDEXING IN 2D ARRAY)
+
+arr[row, col]
+
+arr[row_slice, col_slice]
+
+
+-----------------------------------------------------------------------------------------------
+
+numpy is built on optimised c/c++ under the hood, so these operations are extremely fast then using python list.
+=> ARRAY operations
 
 
 
