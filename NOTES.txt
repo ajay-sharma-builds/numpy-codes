@@ -127,8 +127,17 @@ arr[row_slice, col_slice]
 -----------------------------------------------------------------------------------------------
 
 numpy is built on optimised c/c++ under the hood, so these operations are extremely fast then using python list.
+
+scalar = single digit
+
 => ARRAY operations
 
+ADDTITON        = arr  +  5
+SUBTRACTION     = arr  -  5
+Multiplication  = arr  *  5
+Division        = arr  / 10
+Element-wise-addition       = arr_a  +  arr_b
+Element-wise-multiplication = arr_a  *  arr_b
 
 
 
